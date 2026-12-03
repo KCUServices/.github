@@ -4,14 +4,14 @@ body:
   - type: markdown
     attributes:
       value: |
-        Obrigado! As ideias que entram nas ferramentas aparecem no CHANGELOG com o teu nome de utilizador e o episódio em que foram feitas.
+        Obrigado! Lemos todas as ideias; as que entram aparecem nas novidades do produto.
   - type: dropdown
     id: ferramenta
     attributes:
-      label: Para que ferramenta?
+      label: Para que produto?
       options:
-        - kcu-window
-        - kcu-stack (o nosso setup)
+        - KCU Estúdio
+        - Outro produto da loja
         - Outra / nova ferramenta
     validations:
       required: true

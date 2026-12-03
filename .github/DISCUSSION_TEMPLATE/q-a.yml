@@ -3,15 +3,15 @@ body:
   - type: markdown
     attributes:
       value: |
-        Antes de perguntar, vê o FAQ do README da ferramenta: muitas respostas já lá estão.
+        Antes de perguntar, vê as perguntas frequentes na página do produto: muitas respostas já lá estão.
         **Nunca coloques aqui chaves, senhas, IPs ou endereços teus.**
   - type: dropdown
     id: ferramenta
     attributes:
-      label: Sobre que ferramenta?
+      label: Sobre que produto?
       options:
-        - kcu-window
-        - kcu-stack (o nosso setup)
+        - KCU Estúdio
+        - Outro produto da loja
         - Outra
     validations:
       required: true
