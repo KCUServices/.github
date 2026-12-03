@@ -6,7 +6,8 @@ Os mesmos que usamos todos os dias. À venda na nossa loja, com apoio direto.
 </p>
 
 <p align="center">
-  <a href="https://whop.com/kcu-services/"><b>🛒 Loja</b></a> ·
+  <a href="https://services.gguerreiro232.com/"><b>🌐 Página da KCU Services</b></a> ·
+  <a href="https://services.gguerreiro232.com/#produtos"><b>🛒 Ver os produtos</b></a> ·
   <a href="https://www.instagram.com/kcu.services">Instagram</a> ·
   <a href="https://github.com/KCUuLAB">KCU Estúdio e ferramentas grátis (KCU Lab)</a>
 </p>
@@ -15,7 +16,7 @@ Os mesmos que usamos todos os dias. À venda na nossa loja, com apoio direto.
 
 <h3 align="center">🛡️ Produtos</h3>
 
-<p align="center">Carrega num produto para ver tudo o que traz, na <a href="https://whop.com/kcu-services/">loja KCU Services</a>.</p>
+<p align="center">Tudo o que cada produto traz está na <a href="https://services.gguerreiro232.com/#produtos">página da KCU Services</a>. Carrega num produto para ir direto à loja.</p>
 
 <table>
   <tr>
