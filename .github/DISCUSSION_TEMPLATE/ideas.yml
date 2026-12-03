@@ -10,8 +10,11 @@ body:
     attributes:
       label: Para que produto?
       options:
-        - KCU Estúdio
-        - Outro produto da loja
+        - Pi-hole anti-apostas
+        - Playbook de Proteção
+        - Checklist de Segurança do Servidor
+        - PIGGY + LifeOS
+        - Assistência KCU
         - Outra / nova ferramenta
     validations:
       required: true
