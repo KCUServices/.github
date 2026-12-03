@@ -8,23 +8,8 @@ Os mesmos que usamos todos os dias. À venda na nossa loja, com apoio direto.
 <p align="center">
   <a href="https://whop.com/kcu-services/"><b>🛒 Loja</b></a> ·
   <a href="https://www.instagram.com/kcu.services">Instagram</a> ·
-  <a href="https://github.com/KCUuLAB">Ferramentas grátis (KCU Lab)</a>
+  <a href="https://github.com/KCUuLAB">KCU Estúdio e ferramentas grátis (KCU Lab)</a>
 </p>
-
----
-
-<h3 align="center">⭐ Em destaque: KCU Estúdio</h3>
-
-<p align="center">
-Um estúdio de vídeo com IA que corre no teu PC: da ideia ao vídeo pronto,<br/>
-com um editor de linha do tempo, legendas animadas, títulos 3D e de vidro.
-</p>
-
-<p align="center">
-  <a href="https://github.com/KCUServices/kcu-estudio"><img alt="O Editor do KCU Estúdio, com a linha do tempo e um título de vidro" src="https://raw.githubusercontent.com/KCUServices/.github/main/profile/img/estudio-editor.webp" width="820"></a>
-</p>
-
-<p align="center"><a href="https://github.com/KCUServices/kcu-estudio"><b>Ver a montra do KCU Estúdio →</b></a></p>
 
 ---
 
@@ -69,10 +54,9 @@ com um editor de linha do tempo, legendas animadas, títulos 3D e de vidro.
       <a href="https://whop.com/kcu-services/kcu-assistencia/">Ver na loja →</a>
     </td>
     <td width="50%" valign="top" align="center">
-      <h4>🎬 KCU Estúdio</h4>
-      O estúdio de vídeo com IA que corre no teu PC.<br/><br/>
-      <a href="https://github.com/KCUServices/kcu-estudio">Ver a montra →</a><br/><br/>
-      <sub>Queres as ferramentas grátis?<br/>Estão no <a href="https://github.com/KCUuLAB">KCU Lab</a>.</sub>
+      <h4>🧪 Procuras o KCU Estúdio?</h4>
+      O estúdio de vídeo com IA e as ferramentas grátis vivem no <a href="https://github.com/KCUuLAB">KCU Lab</a>.<br/><br/>
+      <a href="https://github.com/KCUuLAB/kcu-studio">Ver o KCU Estúdio →</a>
     </td>
   </tr>
 </table>
