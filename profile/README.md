@@ -1,16 +1,16 @@
-<h2 align="center">KCU Services 🛠️</h2>
+<div align="center"><a name="readme-top"></a>
 
-<p align="center">
-Produtos para pôr o teu PC e o teu servidor de casa a funcionar, e a proteger quem lá vive.<br/>
-Os mesmos que usamos todos os dias. À venda na nossa loja, com apoio direto.
-</p>
+<img src="banner.png" alt="KCU Services" width="100%">
 
-<p align="center">
-  <a href="https://services.gguerreiro232.com/"><b>🌐 Página da KCU Services</b></a> ·
-  <a href="https://services.gguerreiro232.com/#produtos"><b>🛒 Ver os produtos</b></a> ·
-  <a href="https://www.instagram.com/kcu.services">Instagram</a> ·
-  <a href="https://github.com/KCUuLAB">KCU Estúdio e ferramentas grátis (KCU Lab)</a>
-</p>
+# KCU Services
+
+**Segurança digital e tecnologia em casa, explicadas de forma simples.**
+
+[🛒 Loja](https://whop.com/kcu-services/) · [📸 Instagram](https://www.instagram.com/kcu.services/) · [💬 Comunidade](https://discord.gg/PB48nVT9Ze)
+
+[![][discord]][discord-link] [![][loja]][loja-link] [![][instagram]][instagram-link]
+
+</div>
 
 ---
 
@@ -75,3 +75,15 @@ Os mesmos que usamos todos os dias. À venda na nossa loja, com apoio direto.
 <p align="center"><sub>
 O nome KCU, os logótipos e as imagens dos produtos são nossos (<a href="https://github.com/KCUServices/.github/blob/main/MARCA.md">marca e imagens</a>).
 </sub></p>
+
+[voltar]: https://img.shields.io/badge/VOLTAR_AO_TOPO-151515?style=flat-square&labelColor=black
+[discord]: https://img.shields.io/badge/Discord-comunidade-5865F2?style=flat-square&labelColor=black&logo=discord&logoColor=white
+[discord-link]: https://discord.gg/PB48nVT9Ze
+[instagram]: https://img.shields.io/badge/Instagram-kcu.services-E4405F?style=flat-square&labelColor=black&logo=instagram&logoColor=white
+[instagram-link]: https://www.instagram.com/kcu.services/
+[youtube]: https://img.shields.io/badge/YouTube-KCU_Lab-FF0000?style=flat-square&labelColor=black&logo=youtube&logoColor=white
+[youtube-link]: https://www.youtube.com/@KCUuLab
+[loja]: https://img.shields.io/badge/Loja-Whop-FA4616?style=flat-square&labelColor=black
+[loja-link]: https://whop.com/kcu-services/
+[licenca]: https://img.shields.io/badge/licença-PolyForm_NC_1.0-E2B04A?style=flat-square&labelColor=black
+[commit]: https://img.shields.io/github/last-commit/KCUServices/.github?style=flat-square&labelColor=black&color=E2B04A&label=atualizado
