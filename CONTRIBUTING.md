@@ -1,10 +1,10 @@
 # Como participar
 
-A KCU Services cresce com quem usa as ferramentas. Há três formas de ajudar:
+A KCU Services cresce com quem usa os produtos. As ferramentas grátis e o código estão no [KCU Lab](https://github.com/KCUuLAB). Há três formas de ajudar:
 
-1. **Ideias e perguntas:** nas [Discussions](https://github.com/orgs/KCUServices/discussions). As ideias que entram ficam no CHANGELOG da ferramenta, com o teu nome de utilizador e o episódio em que foram feitas.
-2. **Erros:** abre uma *issue* no repositório da ferramenta, com os passos para o repetir.
-3. **Código:** abre primeiro uma discussão a explicar o que queres mudar. Ao enviar código aceitas que ele fica sob a mesma licença do repositório.
+1. **Ideias e perguntas:** nas [Discussions](https://github.com/orgs/KCUServices/discussions). Servem para os produtos da KCU Services.
+2. **Erros:** abre uma *issue* no repositório da ferramenta, no KCU Lab, com os passos para o repetir.
+3. **Código:** abre primeiro uma discussão no KCU Lab a explicar o que queres mudar. Ao enviar código aceitas que ele fica sob a mesma licença do repositório.
 
 ## Regras de ouro
 
