@@ -56,7 +56,7 @@
     </td>
     <td width="50%" valign="top" align="center">
       <h4>🧪 Procuras o KCU Estúdio?</h4>
-      O estúdio de vídeo com IA e as ferramentas grátis vivem no <a href="https://github.com/KCUuLAB">KCU Lab</a>.<br/><br/>
+      O estúdio de vídeo com IA tem organização própria: <a href="https://github.com/KCU-Estudio">KCU Estúdio</a>. As ferramentas grátis vivem no <a href="https://github.com/KCUuLAB">KCU Lab</a>.<br/><br/>
       <a href="https://github.com/KCUuLAB/kcu-studio">Ver o KCU Estúdio →</a>
     </td>
   </tr>
