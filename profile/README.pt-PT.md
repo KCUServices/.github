@@ -6,7 +6,7 @@
 
 **Segurança digital e tecnologia em casa, explicadas de forma simples.**
 
-[English](https://github.com/KCUServices/.github/blob/main/profile/README.md) · **Português (Portugal)**
+[English](https://github.com/KCUServices/.github/blob/main/profile/README.md) · **Português (Portugal)** · [Português (Brasil)](https://github.com/KCUServices/.github/blob/main/profile/README.pt-BR.md) · [Español](https://github.com/KCUServices/.github/blob/main/profile/README.es.md) · [Français](https://github.com/KCUServices/.github/blob/main/profile/README.fr.md) · [Deutsch](https://github.com/KCUServices/.github/blob/main/profile/README.de.md) · [Italiano](https://github.com/KCUServices/.github/blob/main/profile/README.it.md)
 
 [🛒 Loja](https://whop.com/kcu-services/) · [📸 Instagram](https://www.instagram.com/kcu.services/) · [💬 Comunidade](https://discord.gg/PB48nVT9Ze)
 
