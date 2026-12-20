@@ -25,13 +25,13 @@
     <td width="50%" valign="top">
       <a href="https://whop.com/kcu-services/kcu-pihole-anti-apostas/"><img alt="Pi-hole anti-gambling in the shop" src="https://raw.githubusercontent.com/KCUServices/.github/main/profile/img/pihole-anti-apostas.png" width="100%"></a>
       <h4>🛡️ Pi-hole anti-gambling</h4>
-      Shuts the door on gambling and pornography across the whole house, on every device connected to the network.<br/>
+      Blocks known gambling and pornography sites on your home network. It does not cover mobile data or devices that use another DNS.<br/>
       <a href="https://whop.com/kcu-services/kcu-pihole-anti-apostas/">See in the shop →</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://whop.com/kcu-services/kcu-playbook-protecao/"><img alt="Protection Playbook in the shop" src="https://raw.githubusercontent.com/KCUServices/.github/main/profile/img/playbook-protecao.png" width="100%"></a>
       <h4>🔒 Protection Playbook</h4>
-      Lock down your home server without exposing a single port to the internet.<br/>
+      The steps to protect a home server without opening ports on the router.<br/>
       <a href="https://whop.com/kcu-services/kcu-playbook-protecao/">See in the shop →</a>
     </td>
   </tr>

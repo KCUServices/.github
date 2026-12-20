@@ -25,13 +25,13 @@
     <td width="50%" valign="top">
       <a href="https://whop.com/kcu-services/kcu-pihole-anti-apostas/"><img alt="Pi-hole anti-paris dans la boutique" src="https://raw.githubusercontent.com/KCUServices/.github/main/profile/img/pihole-anti-apostas.png" width="100%"></a>
       <h4>🛡️ Pi-hole anti-paris</h4>
-      Ferme la porte aux paris et à la pornographie dans toute la maison, sur tous les appareils connectés au réseau.<br/>
+      Bloque les sites connus de paris et de pornographie sur le réseau de la maison. Ne couvre pas les données mobiles ni les appareils qui utilisent un autre DNS.<br/>
       <a href="https://whop.com/kcu-services/kcu-pihole-anti-apostas/">Voir dans la boutique →</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://whop.com/kcu-services/kcu-playbook-protecao/"><img alt="Playbook de protection dans la boutique" src="https://raw.githubusercontent.com/KCUServices/.github/main/profile/img/playbook-protecao.png" width="100%"></a>
       <h4>🔒 Playbook de protection</h4>
-      Verrouille ton serveur à la maison sans exposer un seul port sur Internet.<br/>
+      Les étapes pour protéger un serveur à la maison sans ouvrir de ports sur le routeur.<br/>
       <a href="https://whop.com/kcu-services/kcu-playbook-protecao/">Voir dans la boutique →</a>
     </td>
   </tr>

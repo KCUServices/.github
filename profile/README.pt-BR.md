@@ -25,13 +25,13 @@
     <td width="50%" valign="top">
       <a href="https://whop.com/kcu-services/kcu-pihole-anti-apostas/"><img alt="Pi-hole antiapostas na loja" src="https://raw.githubusercontent.com/KCUServices/.github/main/profile/img/pihole-anti-apostas.png" width="100%"></a>
       <h4>🛡️ Pi-hole antiapostas</h4>
-      Fecha a porta para as apostas e a pornografia na casa toda, em todos os aparelhos ligados à rede.<br/>
+      Bloqueia sites conhecidos de apostas e de pornografia na rede de casa. Não cobre os dados móveis nem aparelhos que usem outro DNS.<br/>
       <a href="https://whop.com/kcu-services/kcu-pihole-anti-apostas/">Ver na loja →</a>
     </td>
     <td width="50%" valign="top">
       <a href="https://whop.com/kcu-services/kcu-playbook-protecao/"><img alt="Playbook de Proteção na loja" src="https://raw.githubusercontent.com/KCUServices/.github/main/profile/img/playbook-protecao.png" width="100%"></a>
       <h4>🔒 Playbook de Proteção</h4>
-      Blinde o seu servidor de casa sem expor uma única porta na internet.<br/>
+      Os passos para proteger um servidor em casa sem abrir portas no roteador.<br/>
       <a href="https://whop.com/kcu-services/kcu-playbook-protecao/">Ver na loja →</a>
     </td>
   </tr>
